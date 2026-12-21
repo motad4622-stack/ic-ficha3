@@ -1,4 +1,4 @@
-Guia de comandos – IC LEDIA
+Guia prático de comandos – IC LEDIA 2026-27
 Elementos do grupo:
 David Carvalho (38331)
 Hugo Pereira (38359)
