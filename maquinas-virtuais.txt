@@ -1,0 +1,4 @@
+Comandos usados na máquina virtual (Ficha 2)
+sudo apt update - atualiza a lista de pacotes disponíveis.
+uname -r - mostra a versão do kernel do Linux.
+lsblk - mostra os discos e as partições.
