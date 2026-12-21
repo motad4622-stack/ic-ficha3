@@ -1,4 +1,4 @@
 Comandos da linha de comandos (Ficha 1)
 pwd - mostra a pasta onde estamos.
-ls -la - lista os ficheiros, incluindo os escondidos.
+ls -la - lista ficheiros e pastas, incluindo os escondidos, com permissões e tamanhos.
 mkdir pasta - cria uma pasta nova.
