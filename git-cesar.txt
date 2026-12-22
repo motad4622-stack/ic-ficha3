@@ -1,0 +1,4 @@
+Comandos de Git - secção de César Coelho
+git log --oneline - mostra o histórico de commits, um por linha.
+git diff - mostra as alterações ainda não preparadas.
+git restore ficheiro - descarta as alterações de um ficheiro.
