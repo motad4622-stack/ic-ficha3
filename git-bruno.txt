@@ -1,0 +1,4 @@
+Comandos de Git - secção de Bruno Costa
+git branch - lista os ramos ou cria um ramo novo.
+git switch nome - muda para outro ramo.
+git merge nome - junta o ramo indicado ao ramo atual.

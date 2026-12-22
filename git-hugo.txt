@@ -1,0 +1,5 @@
+Comandos de Git - secção de Hugo Pereira
+git clone URL - copia um repositório do GitHub para o computador.
+git pull - recebe e junta ao ramo atual as alterações que estão no GitHub.
+git push - envia os commits locais para o GitHub.
+git status - mostra o estado dos ficheiros do repositório.
